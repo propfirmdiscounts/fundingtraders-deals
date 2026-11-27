@@ -1,6 +1,6 @@
 # FundingTraders Discount Code, Deals History & Dataset
 
-As of November 2026, the verified FundingTraders discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "50% Off $100K+ Accounts (code PFD)".
+As of November 2026, the verified FundingTraders discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Thanksgiving: 70% Off Your Next Account (code PFD)".
 
 > FundingTraders is the best prop firm for serious traders that want to monetize their trading. We offer evaluation services for all types of traders. Our evaluations are designed to make you a professional trader and build a lifelong skill that you can take anywhere.
 > Led by a veteran Wall Street Trader.
@@ -8,30 +8,30 @@ As of November 2026, the verified FundingTraders discount code is PFD — 50% OF
 > — FundingTraders, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundingtraders.com)
 
 - Code: PFD
-- Discount: 50% off (what the code takes off the firm's newest deal; it applies to every FundingTraders deal, whatever form that deal is stated in)
+- Discount: 70% off (what the code takes off the firm's newest deal; it applies to every FundingTraders deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-19
-- Trustpilot: [3.1/5 (3304 reviews)](https://www.trustpilot.com/review/fundingtraders.com)
+- Last deal published: 2026-11-26
+- Trustpilot: [3/5 (3309 reviews)](https://www.trustpilot.com/review/fundingtraders.com)
 - GitHub repository: [FundingTraders Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundingtraders-deals)
 - Activate: [Activate FundingTraders Discount Code](https://propfirmdiscount.com/go/fundingtraders)
 - Firm page: [FundingTraders Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/fundingtraders/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundingTraders API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundingTraders deal: 50% Off $100K+ Accounts (code PFD)
+## Latest FundingTraders deal: Thanksgiving: 70% Off Your Next Account (code PFD)
 
-- Published: 2026-11-19
-- Offer ends: 2026-11-23 09:00 (ended)
-- Offer: 50% off
-- Scope: $100K+ Accounts
+- Published: 2026-11-26
+- Offer ends: Limited time
+- Offer: 70% off
+- Scope: Your Next Ft Account
 - Code: PFD
-- Deal page: [FundingTraders Deal Page](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-100k-plus-accounts/)
+- Deal page: [FundingTraders Deal Page](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/)
 
 ## FundingTraders Discount Code & Deals History FAQ
 
 **What is the FundingTraders discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 50% off FundingTraders challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 70% off FundingTraders challenges and accounts.
 
 **Does the FundingTraders discount code expire?**
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundingTraders deal?**
 
-**50% Off $100K+ Accounts (code PFD)** — published 2026-11-19. Offer ends: 2026-11-23 09:00 (ended). The offer is 50% off.
+**Thanksgiving: 70% Off Your Next Account (code PFD)** — published 2026-11-26. Offer ends: Limited time. The offer is 70% off.
 
 ---
 
 ## FundingTraders Deals History
 
-Total deals tracked: **100**
+Total deals tracked: **101**
 
-### 2026 (76 deals)
+### 2026 (77 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-26 | FundingTraders: Thanksgiving: 70% Off Your Next Account (code PFD) | 70% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/) |
 | 2026-11-19 | FundingTraders: 50% Off $100K+ Accounts (code PFD) | 50% off | 2026-11-23 09:00 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-100k-plus-accounts/) |
 | 2026-11-18 | FundingTraders: $500 Off the $100K Instant Account (code PFD) | $500 Off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-500-off-100k-instant-funded/) |
 | 2026-11-17 | FundingTraders: Black Friday Up to 70% Off (code PFD) | 70% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-black-friday-up-to-70-off/) |
