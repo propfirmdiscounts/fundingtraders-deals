@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 13524,
+    "title": "70% Off Every Account For Cyber Monday (code PFD)",
+    "offer_type": "coupon",
+    "discount_value": "70%",
+    "scope": [
+      "All Accounts"
+    ],
+    "date_published": "2026-11-30",
+    "date_exp": "Limited time",
+    "event": "Cyber Monday",
+    "last_verified": "2026-11-30",
+    "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/",
+    "prop_firm": "FundingTraders",
+    "prop_firm_slug": "fundingtraders",
+    "standing_code": "PFD",
+    "standing_discount": "70%",
+    "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundingtraders/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13489,
     "title": "Thanksgiving: 70% Off Your Next Account (code PFD)",
     "offer_type": "coupon",
