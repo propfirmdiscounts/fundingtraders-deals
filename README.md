@@ -53,7 +53,7 @@ Total deals tracked: **103**
 |---|---|---|---|---|---|
 | 2026-12-01 | FundingTraders: 50% Off All Accounts Plus A Free Match (code PFD) | 50% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/) |
 | 2026-11-30 | FundingTraders: 70% Off Every Account For Cyber Monday (code PFD) | 70% off | Limited time | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/) |
-| 2026-11-26 | FundingTraders: Thanksgiving: 70% Off Your Next Account (code PFD) | 70% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/) |
+| 2026-11-26 | FundingTraders: Thanksgiving: 70% Off Your Next Account (code PFD) | 70% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/) |
 | 2026-11-19 | FundingTraders: 50% Off $100K+ Accounts (code PFD) | 50% off | 2026-11-23 09:00 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-100k-plus-accounts/) |
 | 2026-11-18 | FundingTraders: $500 Off the $100K Instant Account (code PFD) | $500 Off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-500-off-100k-instant-funded/) |
 | 2026-11-17 | FundingTraders: Black Friday Up to 70% Off (code PFD) | 70% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-black-friday-up-to-70-off/) |
