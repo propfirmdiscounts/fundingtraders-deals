@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 13851,
+    "title": "Green Monday Window Five Bundle (code PFD)",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "Every Challenge; 100% Profit Split, 200% Refund Rate, 300% Cashback In Ft Points"
+    ],
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-15",
+    "event": "Christmas",
+    "last_verified": "2026-12-14",
+    "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/",
+    "prop_firm": "FundingTraders",
+    "prop_firm_slug": "fundingtraders",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundingtraders/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13555,
     "title": "50% Off All Accounts Plus A Free Match (code PFD)",
     "offer_type": "coupon",
@@ -8,7 +30,7 @@
       "All Accounts"
     ],
     "date_published": "2026-12-01",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "event": null,
     "last_verified": "2026-12-01",
     "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/",
@@ -30,7 +52,7 @@
       "All Accounts"
     ],
     "date_published": "2026-11-30",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "event": "Cyber Monday",
     "last_verified": "2026-11-30",
     "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/",
