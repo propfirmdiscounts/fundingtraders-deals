@@ -21,7 +21,7 @@ As of December 2026, the verified FundingTraders discount code is PFD — 50% OF
 ## Latest FundingTraders deal: Green Monday Window Five Bundle (code PFD)
 
 - Published: 2026-12-14
-- Offer ends: 2026-12-15
+- Offer ends: 2026-12-15 (ended)
 - Offer: 50% off
 - Event: Christmas
 - Scope: Every Challenge; 100% Profit Split, 200% Refund Rate, 300% Cashback In Ft Points
@@ -40,7 +40,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundingTraders deal?**
 
-**Green Monday Window Five Bundle (code PFD)** — published 2026-12-14. Offer ends: 2026-12-15. The offer is 50% off.
+**Green Monday Window Five Bundle (code PFD)** — published 2026-12-14. Offer ends: 2026-12-15 (ended). The offer is 50% off.
 
 ---
 
@@ -52,7 +52,7 @@ Total deals tracked: **104**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-14 | FundingTraders: Green Monday Window Five Bundle (code PFD) | 50% off | 2026-12-15 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/) |
+| 2026-12-14 | FundingTraders: Green Monday Window Five Bundle (code PFD) | 50% off | 2026-12-15 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/) |
 | 2026-12-01 | FundingTraders: 50% Off All Accounts Plus A Free Match (code PFD) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/) |
 | 2026-11-30 | FundingTraders: 70% Off Every Account For Cyber Monday (code PFD) | 70% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/) |
 | 2026-11-26 | FundingTraders: Thanksgiving: 70% Off Your Next Account (code PFD) | 70% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/) |
