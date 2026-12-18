@@ -2,8 +2,7 @@
 
 As of December 2026, the verified FundingTraders discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Green Monday Window Five Bundle (code PFD)".
 
-> FundingTraders is the best prop firm for serious traders that want to monetize their trading. We offer evaluation services for all types of traders. Our evaluations are designed to make you a professional trader and build a lifelong skill that you can take anywhere.
-> Led by a veteran Wall Street Trader.
+> Trading-style fit is the thread through this FundingTraders profile: company information, contact details and trader reviews, then regular fees by account type and size. Forex/CFD routes include 1-Step and 1-Step Rush evaluations, 2-Step Day, Pro10 and Swing accounts, and Instant funding, each with profit target, drawdown, consistency, profit split and payout rules to weigh before entering. Current deals and discount codes are listed on the separate FundingTraders deals page.
 >
 > — FundingTraders, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundingtraders.com)
 
