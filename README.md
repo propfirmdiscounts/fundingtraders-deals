@@ -1,6 +1,6 @@
 # FundingTraders Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundingTraders discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Green Monday Window Five Bundle (code PFD)".
+As of December 2026, the verified FundingTraders discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "$5K Instant Funded Only $25 (code PFD)".
 
 > Trading-style fit is the thread through this FundingTraders profile: company information, contact details and trader reviews, then regular fees by account type and size. Forex/CFD routes include 1-Step and 1-Step Rush evaluations, 2-Step Day, Pro10 and Swing accounts, and Instant funding, each with profit target, drawdown, consistency, profit split and payout rules to weigh before entering. Current deals and discount codes are listed on the separate FundingTraders deals page.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified FundingTraders discount code is PFD — 50% OF
 - Code: PFD
 - Discount: 50% off (what the code takes off the firm's newest deal; it applies to every FundingTraders deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-14
+- Last deal published: 2026-12-19
 - Trustpilot: [2.9/5 (3291 reviews)](https://www.trustpilot.com/review/fundingtraders.com)
 - GitHub repository: [FundingTraders Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundingtraders-deals)
 - Activate: [Activate FundingTraders Discount Code](https://propfirmdiscount.com/go/fundingtraders)
@@ -17,15 +17,15 @@ As of December 2026, the verified FundingTraders discount code is PFD — 50% OF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundingTraders API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundingTraders deal: Green Monday Window Five Bundle (code PFD)
+## Latest FundingTraders deal: $5K Instant Funded Only $25 (code PFD)
 
-- Published: 2026-12-14
-- Offer ends: 2026-12-15 (ended)
-- Offer: 50% off
+- Published: 2026-12-19
+- Offer ends: 2026-12-31
+- Offer: Only $25
 - Event: Christmas
-- Scope: Every Challenge; 100% Profit Split, 200% Refund Rate, 300% Cashback In Ft Points
+- Scope: $5K Instant Funded Account, No Evaluation
 - Code: PFD
-- Deal page: [FundingTraders Deal Page](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/)
+- Deal page: [FundingTraders Deal Page](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/)
 
 ## FundingTraders Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundingTraders deal?**
 
-**Green Monday Window Five Bundle (code PFD)** — published 2026-12-14. Offer ends: 2026-12-15 (ended). The offer is 50% off.
+**$5K Instant Funded Only $25 (code PFD)** — published 2026-12-19. Offer ends: 2026-12-31. The offer is Only $25.
 
 ---
 
 ## FundingTraders Deals History
 
-Total deals tracked: **104**
+Total deals tracked: **105**
 
-### 2026 (80 deals)
+### 2026 (81 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-19 | FundingTraders: $5K Instant Funded Only $25 (code PFD) | Only $25 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/) |
 | 2026-12-14 | FundingTraders: Green Monday Window Five Bundle (code PFD) | 50% off | 2026-12-15 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/) |
 | 2026-12-01 | FundingTraders: 50% Off All Accounts Plus A Free Match (code PFD) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/) |
 | 2026-11-30 | FundingTraders: 70% Off Every Account For Cyber Monday (code PFD) | 70% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/) |

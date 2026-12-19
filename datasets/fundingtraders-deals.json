@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 13918,
+    "title": "$5K Instant Funded Only $25 (code PFD)",
+    "offer_type": "coupon",
+    "discount_value": "Only $25",
+    "scope": [
+      "$5K Instant Funded Account, No Evaluation"
+    ],
+    "date_published": "2026-12-19",
+    "date_exp": "2026-12-31",
+    "event": "Christmas",
+    "last_verified": "2026-12-19",
+    "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/",
+    "prop_firm": "FundingTraders",
+    "prop_firm_slug": "fundingtraders",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundingtraders/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13851,
     "title": "Green Monday Window Five Bundle (code PFD)",
     "offer_type": "coupon",
