@@ -2,7 +2,8 @@
 
 As of December 2026, the verified FundingTraders discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "$5K Instant Funded Only $25 (code PFD)".
 
-> Trading-style fit is the thread through this FundingTraders profile: company information, contact details and trader reviews, then regular fees by account type and size. Forex/CFD routes include 1-Step and 1-Step Rush evaluations, 2-Step Day, Pro10 and Swing accounts, and Instant funding, each with profit target, drawdown, consistency, profit split and payout rules to weigh before entering. Current deals and discount codes are listed on the separate FundingTraders deals page.
+> FundingTraders is the best prop firm for serious traders that want to monetize their trading. We offer evaluation services for all types of traders. Our evaluations are designed to make you a professional trader and build a lifelong skill that you can take anywhere.
+> Led by a veteran Wall Street Trader.
 >
 > — FundingTraders, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundingtraders.com)
 
@@ -10,7 +11,7 @@ As of December 2026, the verified FundingTraders discount code is PFD — 50% OF
 - Discount: 50% off (what the code takes off the firm's newest deal; it applies to every FundingTraders deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-19
-- Trustpilot: [2.9/5 (3291 reviews)](https://www.trustpilot.com/review/fundingtraders.com)
+- Trustpilot: [2.9/5 (3296 reviews)](https://www.trustpilot.com/review/fundingtraders.com)
 - GitHub repository: [FundingTraders Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundingtraders-deals)
 - Activate: [Activate FundingTraders Discount Code](https://propfirmdiscount.com/go/fundingtraders)
 - Firm page: [FundingTraders Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/fundingtraders/)
