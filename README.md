@@ -46,13 +46,14 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 ## FundingTraders Deals History
 
-Total deals tracked: **105**
+Total deals tracked: **106**
 
-### 2026 (81 deals)
+### 2026 (82 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-19 | FundingTraders: $5K Instant Funded Only $25 (code PFD) | Only $25 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/) |
+| 2026-12-16 | FundingTraders: Rush From $39, 3% Target (code PFD) | From $39 | 2026-12-31 | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-1-step-rush-39-funded-winter/) |
 | 2026-12-14 | FundingTraders: Green Monday Window Five Bundle (code PFD) | 50% off | 2026-12-15 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/) |
 | 2026-12-01 | FundingTraders: 50% Off All Accounts Plus A Free Match (code PFD) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/) |
 | 2026-11-30 | FundingTraders: 70% Off Every Account For Cyber Monday (code PFD) | 70% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/) |

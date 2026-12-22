@@ -22,6 +22,28 @@
     "code_state": "standing"
   },
   {
+    "deal_id": 14008,
+    "title": "Rush From $39, 3% Target (code PFD)",
+    "offer_type": "deal",
+    "discount_value": "From $39",
+    "scope": [
+      "1-Step Rush $5K, $10K, $20K"
+    ],
+    "date_published": "2026-12-16",
+    "date_exp": "2026-12-31",
+    "event": null,
+    "last_verified": "2026-12-16",
+    "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-1-step-rush-39-funded-winter/",
+    "prop_firm": "FundingTraders",
+    "prop_firm_slug": "fundingtraders",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundingtraders/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13851,
     "title": "Green Monday Window Five Bundle (code PFD)",
     "offer_type": "coupon",
