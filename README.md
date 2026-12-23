@@ -1,6 +1,6 @@
 # FundingTraders Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundingTraders discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 70% Off, Free Upgrades (code PFD)".
+As of December 2026, the verified FundingTraders discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Day 13 Giveaway for 6 Winners (code PFD)".
 
 > FundingTraders is the best prop firm for serious traders that want to monetize their trading. We offer evaluation services for all types of traders. Our evaluations are designed to make you a professional trader and build a lifelong skill that you can take anywhere.
 > Led by a veteran Wall Street Trader.
@@ -10,7 +10,7 @@ As of December 2026, the verified FundingTraders discount code is PFD — 70% OF
 - Code: PFD
 - Discount: 70% off (what the code takes off the firm's newest deal; it applies to every FundingTraders deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-22
+- Last deal published: 2026-12-23
 - Trustpilot: [2.9/5 (3296 reviews)](https://www.trustpilot.com/review/fundingtraders.com)
 - GitHub repository: [FundingTraders Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundingtraders-deals)
 - Activate: [Activate FundingTraders Discount Code](https://propfirmdiscount.com/go/fundingtraders)
@@ -18,15 +18,15 @@ As of December 2026, the verified FundingTraders discount code is PFD — 70% OF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundingTraders API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundingTraders deal: Christmas 70% Off, Free Upgrades (code PFD)
+## Latest FundingTraders deal: Day 13 Giveaway for 6 Winners (code PFD)
 
-- Published: 2026-12-22
-- Offer ends: 2026-12-25
-- Offer: 70% off
+- Published: 2026-12-23
+- Offer ends: Limited time
+- Offer: 6 Winners
 - Event: Christmas
-- Scope: Christmas Day 12 Account Entry, Free Upgrades
+- Scope: Day 13 Giveaway, 6 Winners, Conditional Prizes
 - Code: PFD
-- Deal page: [FundingTraders Deal Page](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/)
+- Deal page: [FundingTraders Deal Page](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/)
 
 ## FundingTraders Discount Code & Deals History FAQ
 
@@ -40,18 +40,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundingTraders deal?**
 
-**Christmas 70% Off, Free Upgrades (code PFD)** — published 2026-12-22. Offer ends: 2026-12-25. The offer is 70% off.
+**Day 13 Giveaway for 6 Winners (code PFD)** — published 2026-12-23. Offer ends: Limited time. The offer is 6 Winners.
 
 ---
 
 ## FundingTraders Deals History
 
-Total deals tracked: **107**
+Total deals tracked: **108**
 
-### 2026 (83 deals)
+### 2026 (84 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-23 | FundingTraders: Day 13 Giveaway for 6 Winners (code PFD) | 6 Winners | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/) |
 | 2026-12-22 | FundingTraders: Christmas 70% Off, Free Upgrades (code PFD) | 70% off | 2026-12-25 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/) |
 | 2026-12-19 | FundingTraders: $5K Instant Funded Only $25 (code PFD) | Only $25 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/) |
 | 2026-12-16 | FundingTraders: Rush From $39, 3% Target (code PFD) | From $39 | 2026-12-31 | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-1-step-rush-39-funded-winter/) |
