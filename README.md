@@ -54,7 +54,7 @@ Total deals tracked: **109**
 |---|---|---|---|---|---|
 | 2026-12-24 | FundingTraders: Grand Finale, 75% Off Every Size (code PFD) | 75% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/) |
 | 2026-12-23 | FundingTraders: Day 13 Giveaway for 6 Winners (code PFD) | 6 Winners | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/) |
-| 2026-12-22 | FundingTraders: Christmas 70% Off, Free Upgrades (code PFD) | 70% off | 2026-12-25 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/) |
+| 2026-12-22 | FundingTraders: Christmas 70% Off, Free Upgrades (code PFD) | 70% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/) |
 | 2026-12-19 | FundingTraders: $5K Instant Funded Only $25 (code PFD) | Only $25 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/) |
 | 2026-12-16 | FundingTraders: Rush From $39, 3% Target (code PFD) | From $39 | 2026-12-31 | — | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-1-step-rush-39-funded-winter/) |
 | 2026-12-14 | FundingTraders: Green Monday Window Five Bundle (code PFD) | 50% off | 2026-12-15 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/) |
