@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 14276,
+    "title": "Drop 4.0 $250K 1-Step From $197 (code PFD)",
+    "offer_type": "deal",
+    "discount_value": "Only $197",
+    "scope": [
+      "$250K 1-Step Standard And Max, 100 Seats, 24 Hours"
+    ],
+    "date_published": "2026-12-28",
+    "date_exp": "2026-12-29 08:00",
+    "event": "Flash Sale",
+    "last_verified": "2026-12-28",
+    "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-drop-4-250k-1-step-from-197/",
+    "prop_firm": "FundingTraders",
+    "prop_firm_slug": "fundingtraders",
+    "standing_code": "PFD",
+    "standing_discount": "75%",
+    "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundingtraders/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 14188,
     "title": "Grand Finale, 75% Off Every Size (code PFD)",
     "offer_type": "coupon",
