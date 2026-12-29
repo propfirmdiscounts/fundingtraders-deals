@@ -1,6 +1,6 @@
 # FundingTraders Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundingTraders discount code is PFD — 75% OFF, which can be applied on the checkout page anytime. The newest is "Drop 4.0 $250K 1-Step From $197 (code PFD)".
+As of December 2026, the verified FundingTraders discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "70% Off Every Account Before 2027 (code PFD)".
 
 > FundingTraders is the best prop firm for serious traders that want to monetize their trading. We offer evaluation services for all types of traders. Our evaluations are designed to make you a professional trader and build a lifelong skill that you can take anywhere.
 > Led by a veteran Wall Street Trader.
@@ -8,9 +8,9 @@ As of December 2026, the verified FundingTraders discount code is PFD — 75% OF
 > — FundingTraders, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundingtraders.com)
 
 - Code: PFD
-- Discount: 75% off (what the code takes off the firm's newest deal; it applies to every FundingTraders deal, whatever form that deal is stated in)
+- Discount: 70% off (what the code takes off the firm's newest deal; it applies to every FundingTraders deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-28
+- Last deal published: 2026-12-29
 - Trustpilot: [2.9/5 (3298 reviews)](https://www.trustpilot.com/review/fundingtraders.com)
 - GitHub repository: [FundingTraders Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundingtraders-deals)
 - Activate: [Activate FundingTraders Discount Code](https://propfirmdiscount.com/go/fundingtraders)
@@ -18,21 +18,21 @@ As of December 2026, the verified FundingTraders discount code is PFD — 75% OF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundingTraders API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundingTraders deal: Drop 4.0 $250K 1-Step From $197 (code PFD)
+## Latest FundingTraders deal: 70% Off Every Account Before 2027 (code PFD)
 
-- Published: 2026-12-28
-- Offer ends: 2026-12-29 08:00
-- Offer: Only $197
-- Event: Flash Sale
-- Scope: $250K 1-Step Standard And Max, 100 Seats, 24 Hours
+- Published: 2026-12-29
+- Offer ends: Limited time
+- Offer: 70% off
+- Event: New Year's Eve
+- Scope: All Accounts, Instant Funded, 1-Step, New Year 2027
 - Code: PFD
-- Deal page: [FundingTraders Deal Page](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-drop-4-250k-1-step-from-197/)
+- Deal page: [FundingTraders Deal Page](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-new-year-2027-70-off-all-accounts/)
 
 ## FundingTraders Discount Code & Deals History FAQ
 
 **What is the FundingTraders discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 75% off FundingTraders challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 70% off FundingTraders challenges and accounts.
 
 **Does the FundingTraders discount code expire?**
 
@@ -40,19 +40,20 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundingTraders deal?**
 
-**Drop 4.0 $250K 1-Step From $197 (code PFD)** — published 2026-12-28. Offer ends: 2026-12-29 08:00. The offer is Only $197.
+**70% Off Every Account Before 2027 (code PFD)** — published 2026-12-29. Offer ends: Limited time. The offer is 70% off.
 
 ---
 
 ## FundingTraders Deals History
 
-Total deals tracked: **110**
+Total deals tracked: **111**
 
-### 2026 (86 deals)
+### 2026 (87 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-28 | FundingTraders: Drop 4.0 $250K 1-Step From $197 (code PFD) | Only $197 | 2026-12-29 08:00 | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-drop-4-250k-1-step-from-197/) |
+| 2026-12-29 | FundingTraders: 70% Off Every Account Before 2027 (code PFD) | 70% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-new-year-2027-70-off-all-accounts/) |
+| 2026-12-28 | FundingTraders: Drop 4.0 $250K 1-Step From $197 (code PFD) | Only $197 | 2026-12-29 08:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-drop-4-250k-1-step-from-197/) |
 | 2026-12-24 | FundingTraders: Grand Finale, 75% Off Every Size (code PFD) | 75% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/) |
 | 2026-12-23 | FundingTraders: Day 13 Giveaway for 6 Winners (code PFD) | 6 Winners | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/) |
 | 2026-12-22 | FundingTraders: Christmas 70% Off, Free Upgrades (code PFD) | 70% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/) |
